@@ -1,0 +1,1 @@
+# Analisis-Kemiringan-Lereng-Berbasis-Python-untuk-Identifikasi-Zona-Potensi-Longsor
